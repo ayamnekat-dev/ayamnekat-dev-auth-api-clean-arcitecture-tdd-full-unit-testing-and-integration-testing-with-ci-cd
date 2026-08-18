@@ -14,7 +14,7 @@
     "lint": "eslint ./"
   },
   "keywords": [],
-  "author": "",
+  "author": "Ayam Nekat",
   "license": "ISC",
   "dependencies": {
     "bcrypt": "^5.1.1",
